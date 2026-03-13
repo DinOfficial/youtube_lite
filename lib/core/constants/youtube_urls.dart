@@ -1,8 +1,6 @@
 class YoutubeUrls {
   YoutubeUrls._();
   //This pattern is usually used when a class is only meant to
-  // store static constants or helper methods, not to create objects.
-
   static const String base = 'https://m.youtube.com';
 
   // Primary navigation
